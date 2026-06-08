@@ -1,0 +1,68 @@
+.parent {
+    background-color: red;
+    height: 5000px;
+    width: 100%;
+    font-size: 24px;
+}
+
+.class1 {
+    background-color: yellow;
+    width: 100%;
+    height: 30px;
+    position: sticky;
+    top: 10px;
+}
+
+
+.class2 {
+    background-color: blue;
+    width: 100%;
+    height: 30px;
+}
+
+
+.class3 {
+    background-color: orange;
+    width: 100%;
+    height: 30px;
+}
+
+
+
+
+
+
+/* .parent {
+    background-color: red;
+    height: 3100px;
+    width: 100%;
+    font-size: 24px;
+}
+
+
+.class1 {
+    background-color: green;
+    height: 30px;
+    width: 100%;
+    position: sticky;
+    top: 10px;
+}
+
+
+.class2 {
+    background-color: orange;
+    height: 30px;
+    width: 100%; 
+}
+
+
+.class3 {
+    background-color: purple;
+    height: 30px;
+    width: 100%;
+}
+
+
+* {
+    margin: 0;
+} */

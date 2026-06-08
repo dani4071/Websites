@@ -1,0 +1,10 @@
+div {
+    background-color: yellow;
+    height: 200px;
+    width: 200px;
+    overflow: scroll;
+}
+
+img {
+    float: right;
+}

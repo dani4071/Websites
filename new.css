@@ -1,0 +1,28 @@
+.div1 {
+    background-color: red;
+    height: 300px;
+    width: 300px;
+    margin-bottom: 80px;
+}
+
+.div2 {
+    background-color: green;
+    height: 300px;
+    width: 300px;
+    margin-top: 400px;
+
+}
+
+body {
+    background-image: url("images/BillzPay_Logo2.png");
+    background-repeat: no-repeat;
+}
+
+
+
+
+
+* {
+    margin: 0;
+    box-sizing: border-box;
+}

@@ -1,0 +1,58 @@
+
+.dotted {
+    border: 5px dotted green;
+}
+
+
+.dashed {
+    border-style: dashed;
+    border-width: 5px;
+    border-color: red;
+}
+
+
+.solid {
+    border-style: solid;
+    border-radius: 10px;
+}
+
+
+.double {
+    border-style: double;
+}
+
+
+.groove {
+    border-style: groove;
+}
+
+
+
+.ridge {
+    border-style: ridge;
+}
+
+
+.inset {
+    border-style: inset;
+}
+
+
+.outset {
+    border-style: outset;
+}
+
+
+.none {
+    border-style: none;
+}
+
+
+.hidden {
+    border-style: hidden;
+}
+
+
+.mix  {
+    border-style: dotted dashed solid double;
+}

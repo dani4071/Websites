@@ -1,0 +1,7 @@
+.manny {
+  height: 300px;
+  width: 10px;
+  background-color: red;
+  max-width: 50%;
+  min-width: 25%;
+}

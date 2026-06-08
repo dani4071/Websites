@@ -1,0 +1,57 @@
+#boy {
+    background-color: red;
+    width: 220px;
+    height: 220px;
+    margin-bottom: 90px;
+    text-transform: capitalize;
+    text-indent: 50px;
+    text-shadow: 2px 2px white;
+}
+
+
+
+#man {
+    background-color: green;
+    width: 320px;
+    height: 320px;
+    margin-top: 150px;
+}
+
+
+
+#king {
+    background-color: white;
+    width: 320px;
+    height: 320px;
+    margin-top: 150px;
+}
+
+
+#work {
+    margin-left: inherit;
+}
+
+/* unvisited link */
+a:link {
+  color: red;
+}
+
+/* visited link */
+a:visited {
+  color: green;
+}
+
+/* mouse over link */
+a:hover {
+  color: hotpink;
+}
+
+/* selected link */
+a:active {
+  color: blue;
+}
+
+
+* {
+    margin: 0px;
+}
